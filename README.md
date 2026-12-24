@@ -1,13 +1,12 @@
 <div align="center">
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="imagenes/banner-oscuro.svg">
   <img src="imagenes/banner.svg" alt="Agente de Beszel: instala el agente de Beszel en Windows como tarea programada, sin NSSM" width="100%">
 </picture>
+</p>
 
-![PowerShell](https://img.shields.io/badge/PowerShell-script-4F7F78?style=flat-square&labelColor=2D3235)
-![Windows y Windows Server](https://img.shields.io/badge/Windows-64%20bits-4F7F78?style=flat-square&labelColor=2D3235)
-![Licencia MIT](https://img.shields.io/badge/licencia-MIT-4F7F78?style=flat-square&labelColor=2D3235)
 
 [Requisitos](#requisitos) · [Instalación](#instalación) · [Uso](#uso) · [Seguridad](#seguridad)
 
